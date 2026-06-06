@@ -1,0 +1,62 @@
+# Objetos compilados
+*.o
+*.ko
+*.obj
+*.lst
+
+# Arquivos pré-compilados
+*.gch
+*.pch
+
+# Bibliotecas e arquivos de objeto estático/compartilhado
+*.lib
+*.a
+*.la
+*.lo
+*.so
+*.so.*
+*.dylib
+
+# Arquivos de módulo do Linux
+*.mod
+*.mod.c
+*.symvers
+modules.order
+
+# Arquivos de tag (gerados pelo ctags/etags)
+tags
+TAGS
+CTAGS
+ETAGS
+GRTAGS
+GPATH
+GTAGS
+GCSCOPE
+GTAGS.files
+
+# Artefatos gerados pelo CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+
+# Arquivos gerados pelo Autotools
+Makefile.in
+aclocal.m4
+autom4te.cache/
+config.cache
+config.log
+config.status
+configure
+libtool
+ltmain.sh
+
+# Arquivos de despejo (Core dumps)
+core
+core.*
+!core/
